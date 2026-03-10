@@ -30,4 +30,4 @@ python main.py
 ```
 
 ## Academic Context
-BSP-2 grade: 19/20 — University of Luxembourg, 2024–2025
+BSP-2 grade: 19/20 BSP-3 grade: 15.5/20 — University of Luxembourg, 2024–2025
